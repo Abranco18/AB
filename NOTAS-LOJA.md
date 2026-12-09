@@ -1,10 +1,10 @@
 # Notas – Zofia & Hanna Warszawa
 
-## Pendente: morada para devoluções / reclamações
-- Página "Regulamin" (/pages/regulamin-sklepu), § 2 pontos 3 e 4.
-- Página "Zwrot / Wymiana" (/pages/zwroty), passo 2 (diz que a morada é enviada por email).
-- Página "Odstąpienie od umowy" (/pages/odstapienie-od-umowy), secção "Skutki" (mesma coisa).
-- Página "Reklamacje" (/pages/reklamacje), secção "Jak złożyć reklamację" (mesma coisa).
-- Neste momento diz que o cliente deve contactar por email antes de devolver e que a morada de devolução é indicada na resposta.
-- Correspondência atual: Diogo Branco LLC, 30 N Gould St Ste R, Sheridan, WY 82801, USA.
-- A fazer: definir uma morada de devoluções (de preferência na Polónia) e atualizar o § 2 do regulamento.
+## Morada de devoluções / reclamações — RESOLVIDO
+- Devoluções e reclamações vão para um armazém na China; a morada exata é enviada ao cliente por email quando ele nos contacta.
+- Páginas com esta regra: Regulamin (§ 2 pt 3-4, § 7 pt 10), Zwrot / Wymiana, Odstąpienie od umowy, Reklamacje, FAQ.
+
+## Pendente
+- Políticas automáticas da Shopify (Definições → Políticas): o dono quer que fiquem vazias — apagar o texto à mão (a ligação não tem permissão).
+- Representante na UE (art. 27 RGPD) — por decidir.
+- App de avaliações — tem de cumprir o Regulamin opinii (verificadas vs não verificadas, média só com verificadas).
